@@ -186,8 +186,6 @@
                 "variant_calling/strelka/test/test.strelka.variants.vcf.gz.tbi"
             ],
             [
-                "test.cram:md5,d41d8cd98f00b204e9800998ecf8427e",
-                "test.cram.crai:md5,d41d8cd98f00b204e9800998ecf8427e",
                 "test.strelka.variants.bcftools_stats.txt:md5,d41d8cd98f00b204e9800998ecf8427e",
                 "test-test_L1.html:md5,d41d8cd98f00b204e9800998ecf8427e",
                 "test-test_L1.zip:md5,d41d8cd98f00b204e9800998ecf8427e",
